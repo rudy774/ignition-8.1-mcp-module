@@ -18,7 +18,7 @@ Every tool works during the trial. You don't need a license key to try it.
 - **10 skills built in.** The agent reads them before it builds: Jython, Perspective, expressions, UDTs, SQL, Vision, alarm pipelines and log diagnostics.
 - **Unlimited agents per gateway.** Each one gets its own key, its own tools and its own limits.
 - **Read-only until you allow changes.** You list the tags and projects each agent may change.
-- **See a change before it runs, and undo it after.** A dry run shows the plan. Big changes and deletes keep a copy that one tool puts back.
+- **See a change before it runs.** A dry run shows the plan. Before a big change, the module keeps a copy that one tool can put back. [What can be undone](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs/latest/backups)
 
 ![The tool switches of one key, grouped by area](images/tool-switches.png)
 
