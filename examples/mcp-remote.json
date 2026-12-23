@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "advanced-mcp": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://GATEWAY:8043/data/advanced-mcp/mcp",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": { "AUTH_HEADER": "Bearer paste the key here" }
+    }
+  }
+}

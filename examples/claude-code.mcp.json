@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "advanced-mcp": {
+      "type": "http",
+      "url": "https://GATEWAY:8043/data/advanced-mcp/mcp",
+      "headers": { "Authorization": "Bearer ${AMCP_KEY}" }
+    }
+  }
+}
