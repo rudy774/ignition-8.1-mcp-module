@@ -6,7 +6,7 @@
 
 Version 1.0.14, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial. You don't need a license key to try it.
 
-[Docs](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs) · [Product page](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) · [Buy a license](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/buy) · [Ask a question](https://www.ignitionaiskills.com/contact)
+[Docs](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs) · [Product page](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) · [Compare Ignition 8.1 MCP servers](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/compare) · [Buy a license](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/buy) · [Ask a question](https://www.ignitionaiskills.com/contact)
 
 **On Ignition 8.3?** That module is coming. [Join the 8.3 waitlist](https://www.ignitionaiskills.com/ignition-8-3-mcp-server)
 
