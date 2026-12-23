@@ -4,7 +4,7 @@
 
 ### [Download the module: free 2-hour trial](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.14/Advanced-MCP-Server-1.0.14.modl)
 
-Every tool works during the trial. You don't need a license key to try it.
+Version 1.0.14, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial. You don't need a license key to try it.
 
 [Docs](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs) · [Product page](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) · [Buy a license](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/buy) · [Ask a question](https://www.ignitionaiskills.com/contact)
 
