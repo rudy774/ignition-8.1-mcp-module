@@ -67,7 +67,7 @@ This is commercial software. This repository has the signed module file and setu
 
 ## Check the file
 
-| | |
+| Module file | Version 1.0.14 |
 |---|---|
 | File | `Advanced-MCP-Server-1.0.14.modl`, 7,706,547 bytes |
 | SHA-256 | `944ce2bdff8ba74ef0710e80fb94fca9531a2e1f9d3143950f547008bc14d600` |
@@ -103,7 +103,7 @@ It sends nothing to us. What an agent reads goes to that agent and the AI servic
 
 [Ignition AI Skills](https://www.ignitionaiskills.com) helps controls engineers use AI agents with Inductive Automation's Ignition.
 
-| | |
+| Product | What it is |
 |---|---|
 | [Advanced MCP Server for Ignition 8.1](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) | The module in this repository. $3,500 per gateway, free trial |
 | [Advanced MCP Server for Ignition 8.3](https://www.ignitionaiskills.com/ignition-8-3-mcp-server) | Coming, waitlist open |
