@@ -2,9 +2,9 @@
 
 **Connect an AI agent to your Ignition 8.1 gateway.** Advanced MCP Server is a gateway module that turns an Ignition SCADA gateway into an MCP server. Claude Code and other AI agents can then work with your tags, alarms, tag history, projects, Perspective and Vision.
 
-### [Download the module: free 2-hour trial](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.14/Advanced-MCP-Server-1.0.14.modl)
+### [Download the module: free 2-hour trial](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.17/Advanced-MCP-Server-1.0.17.modl)
 
-Version 1.0.14, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial. You don't need a license key to try it.
+Version 1.0.17, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial. You don't need a license key to try it.
 
 [Docs](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs) · [Product page](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) · [Compare Ignition 8.1 MCP servers](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/compare) · [Buy a license](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/buy) · [Ask a question](https://www.ignitionaiskills.com/contact)
 
@@ -24,7 +24,7 @@ Version 1.0.14, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial
 
 ## Install the module
 
-1. [Download the module file](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.14/Advanced-MCP-Server-1.0.14.modl).
+1. [Download the module file](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.17/Advanced-MCP-Server-1.0.17.modl).
 2. On the gateway web page, open **Config > System > Modules**, click **Install or Upgrade a Module...**, choose the file and accept the certificate.
 3. Open **Config > Advanced MCP > Settings** and turn on **Master switch**.
 4. Open **Config > Advanced MCP > Keys and tools**, click **Create the first key**, and copy the key. It is shown once.
@@ -67,10 +67,10 @@ This is commercial software. This repository has the signed module file and setu
 
 ## Check the file
 
-| Module file | Version 1.0.14 |
+| Module file | Version 1.0.17 |
 |---|---|
-| File | `Advanced-MCP-Server-1.0.14.modl`, 7,706,547 bytes |
-| SHA-256 | `944ce2bdff8ba74ef0710e80fb94fca9531a2e1f9d3143950f547008bc14d600` |
+| File | `Advanced-MCP-Server-1.0.17.modl`, 7,786,069 bytes |
+| SHA-256 | `9f763001bc8474db8c6582cc3024969260909fbe23ce9a7cc92783b5709391fe` |
 | Certificate thumbprint, as the gateway shows it | `3E:60:C0:1E:2E:8D:DF:10:37:31:74:72:85:68:68:9D:8B:0B:EB:56` |
 
 ## Ignition 8.3 MCP module: join the waitlist
