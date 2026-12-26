@@ -1,4 +1,4 @@
-# Ignition 8.1 MCP Module: Free Trial
+# Advanced MCP Module for Ignition 8.1: MCP Server with a Free Trial
 
 **Connect an AI agent to your Ignition 8.1 gateway.** Advanced MCP Server is a gateway module that turns an Ignition SCADA gateway into an MCP server. Claude Code and other AI agents can then work with your tags, alarms, tag history, projects, Perspective and Vision.
 
@@ -12,7 +12,7 @@ Version 1.0.17, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial
 
 ![The Keys and tools page: a list of AI agents, each with its own key, profile, number of tools and what it can change](images/keys-and-rights.png)
 
-## What the Ignition 8.1 MCP server does
+## What the Advanced MCP module for Ignition 8.1 does
 
 - **157 tools for your AI agent:** tags and UDTs, OPC, alarms, tag history, projects and scripts, named queries and SQL, Perspective, Vision, gateway logs and settings, users and security.
 - **10 skills built in.** The agent reads them before it builds: Jython, Perspective, expressions, UDTs, SQL, Vision, alarm pipelines and log diagnostics.
@@ -73,7 +73,7 @@ This is commercial software. This repository has the signed module file and setu
 | SHA-256 | `9f763001bc8474db8c6582cc3024969260909fbe23ce9a7cc92783b5709391fe` |
 | Certificate thumbprint, as the gateway shows it | `3E:60:C0:1E:2E:8D:DF:10:37:31:74:72:85:68:68:9D:8B:0B:EB:56` |
 
-## Ignition 8.3 MCP module: join the waitlist
+## Advanced MCP module for Ignition 8.3: join the waitlist
 
 Advanced MCP Server for Ignition 8.3 is a separate module, planned for late January 2027. [Join the waitlist](https://www.ignitionaiskills.com/ignition-8-3-mcp-server) and we'll email you when it's ready.
 
