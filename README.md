@@ -2,9 +2,9 @@
 
 **Connect an AI agent to your Ignition 8.1 gateway.** Advanced MCP Server is a gateway module that turns an Ignition SCADA gateway into an MCP server. Claude Code and other AI agents can then work with your tags, alarms, tag history, projects, Perspective and Vision.
 
-### [Download the module: free 2-hour trial](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.17/Advanced-MCP-Server-1.0.17.modl)
+### [Download the module: free 2-hour trial](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.21/Advanced-MCP-Server-1.0.21.modl)
 
-Version 1.0.17, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial. You don't need a license key to try it.
+Version 1.0.21, for Ignition 8.1.33 to 8.1.57. Every tool works during the trial. You don't need a license key to try it.
 
 [Docs](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/docs) · [Product page](https://www.ignitionaiskills.com/ignition-8-1-mcp-server) · [Compare Ignition 8.1 MCP servers](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/compare) · [Buy a license](https://www.ignitionaiskills.com/ignition-8-1-mcp-server/buy) · [Ask a question](https://www.ignitionaiskills.com/contact)
 
@@ -14,7 +14,7 @@ Version 1.0.17, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial
 
 ## What the Advanced MCP module for Ignition 8.1 does
 
-- **157 tools for your AI agent:** tags and UDTs, OPC, alarms, tag history, projects and scripts, named queries and SQL, Perspective, Vision, gateway logs and settings, users and security.
+- **158 tools for your AI agent:** tags and UDTs, OPC, alarms, tag history, projects and scripts, named queries and SQL, Perspective, Vision, gateway logs and settings, users and security.
 - **10 skills built in.** The agent reads them before it builds: Jython, Perspective, expressions, UDTs, SQL, Vision, alarm pipelines and log diagnostics.
 - **Unlimited agents per gateway.** Each one gets its own key, its own tools and its own limits.
 - **Read-only until you allow changes.** You list the tags and projects each agent may change.
@@ -24,7 +24,7 @@ Version 1.0.17, for Ignition 8.1.33 to 8.1.56. Every tool works during the trial
 
 ## Install the module
 
-1. [Download the module file](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.17/Advanced-MCP-Server-1.0.17.modl).
+1. [Download the module file](https://github.com/rudy774/ignition-8.1-mcp-module/releases/download/v1.0.21/Advanced-MCP-Server-1.0.21.modl).
 2. On the gateway web page, open **Config > System > Modules**, click **Install or Upgrade a Module...**, choose the file and accept the certificate.
 3. Open **Config > Advanced MCP > Settings** and turn on **Master switch**.
 4. Open **Config > Advanced MCP > Keys and tools**, click **Create the first key**, and copy the key. It is shown once.
@@ -53,7 +53,7 @@ claude mcp add --transport http advanced-mcp https://GATEWAY:8043/data/advanced-
 
 ## Requirements
 
-- Ignition 8.1.33 to 8.1.56. It does not run on Ignition 8.3.
+- Ignition 8.1.33 to 8.1.57. It does not run on Ignition 8.3.
 - Not for Ignition Maker Edition. Ignition Edge has not been tested at this time.
 - Do not use it on safety systems. Start on a test gateway.
 
@@ -67,10 +67,10 @@ This is commercial software. This repository has the signed module file and setu
 
 ## Check the file
 
-| Module file | Version 1.0.17 |
+| Module file | Version 1.0.21 |
 |---|---|
-| File | `Advanced-MCP-Server-1.0.17.modl`, 7,786,069 bytes |
-| SHA-256 | `9f763001bc8474db8c6582cc3024969260909fbe23ce9a7cc92783b5709391fe` |
+| File | `Advanced-MCP-Server-1.0.21.modl`, 7,835,506 bytes |
+| SHA-256 | `915c8a691d099313796428292159f39685f97378f7c25774d425fe83ebee7010` |
 | Certificate thumbprint, as the gateway shows it | `3E:60:C0:1E:2E:8D:DF:10:37:31:74:72:85:68:68:9D:8B:0B:EB:56` |
 
 ## Advanced MCP module for Ignition 8.3: join the waitlist
@@ -82,7 +82,7 @@ Working in 8.3 today? The [Ignition 8.3 skills](https://www.ignitionaiskills.com
 ## Questions
 
 **Is there an MCP server for Ignition 8.1?**
-Yes. Advanced MCP Server is a gateway module for Ignition 8.1.33 to 8.1.56. Download it here and try it free.
+Yes. Advanced MCP Server is a gateway module for Ignition 8.1.33 to 8.1.57. Download it here and try it free.
 
 **Is there an MCP server for Ignition 8.3?**
 Ours is planned for late January 2027. The [waitlist](https://www.ignitionaiskills.com/ignition-8-3-mcp-server) is open.
